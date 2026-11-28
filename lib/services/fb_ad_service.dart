@@ -12,7 +12,7 @@ class FbAdService {
   }
 
   bool _isInitialized = false;
-  static const platform = MethodChannel('com.rbx_calculator/facebook_ads');
+  static const platform = MethodChannel('com.roblox_calculator/facebook_ads');
   
   Completer<void>? _interstitialDismissCompleter;
 

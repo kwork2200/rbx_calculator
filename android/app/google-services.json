@@ -7,12 +7,17 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:700377261447:android:2909483c07bca3cd4e9f22",
+        "mobilesdk_app_id": "1:700377261447:android:ea3aaec0b30b06e64e9f22",
         "android_client_info": {
-          "package_name": "com.rbx_calculator"
+          "package_name": "com.roblox_calculator"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "700377261447-p8dco0hjvmdkcb9c4nk12umcipjs72kt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyApeTnaTFpr97dnARj_jWfpdpzZpC6B9r8"
@@ -20,7 +25,19 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "700377261447-p8dco0hjvmdkcb9c4nk12umcipjs72kt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "700377261447-qnlb0m7nc5os938j5hca5lcf2lj3kqcr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ezyReview"
+              }
+            }
+          ]
         }
       }
     }

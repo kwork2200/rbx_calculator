@@ -1,4 +1,4 @@
-package com.rbx_calculator
+package com.roblox_calculator
 
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
@@ -30,7 +30,7 @@ import com.facebook.ads.NativeAdListener
 import com.facebook.ads.AdSize as FbAdSize
 
 class MainActivity : FlutterActivity() {
-    private val CHANNEL = "com.rbx_calculator/facebook_ads"
+    private val CHANNEL = "com.roblox_calculator/facebook_ads"
     private var fbInterstitialAd: InterstitialAd? = null
     private var fbBannerAd: AdView? = null
     private var fbNativeAd: FbNativeAd? = null

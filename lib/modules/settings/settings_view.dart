@@ -70,7 +70,7 @@ class SettingsView extends GetView<SettingsController> {
                   label: 'Rate Us',
                   onTap: () async {
                     final uri = Uri.parse(
-                      'https://play.google.com/store/apps/details?id=com.rbx_calculator',
+                      'https://play.google.com/store/apps/details?id=com.roblox_calculator',
                     );
                     if (await canLaunchUrl(uri)) {
                       await launchUrl(uri, mode: LaunchMode.externalApplication);

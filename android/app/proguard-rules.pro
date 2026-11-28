@@ -9,9 +9,9 @@
 
 # Add any project specific keep options here:
 
-# Keep app package classes (com.rbx_calculator)
--keep class com.rbx_calculator.** { *; }
--keepclassmembers class com.rbx_calculator.** { *; }
+# Keep app package classes (com.roblox_calculator)
+-keep class com.roblox_calculator.** { *; }
+-keepclassmembers class com.roblox_calculator.** { *; }
 
 # Keep classes used via reflection / platform channel from Flutter
 -keep class * extends io.flutter.plugin.platform.PlatformViewFactory
